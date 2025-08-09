@@ -1,0 +1,129 @@
+{
+  "page": {
+    "title": "Task Management",
+    "layout": "sidebar-left",
+    "theme": "light",
+    "responsive": true,
+    "sections": [
+      {
+        "type": "sidebar",
+        "props": {
+          "logo": "/assets/teamsync-logo.png",
+          "menu": [
+            "Dashboard",
+            "My Tasks",
+            "Team Tasks",
+            "Create Task",
+            "Deadlines",
+            "Reports"
+          ],
+          "activeMenu": "My Tasks"
+        }
+      },
+      {
+        "type": "header",
+        "props": {
+          "title": "Hello, [User]",
+          "subtitle": "Manage your tasks, assign work, and track deadlines",
+          "actions": ["Search", "Notifications", "Profile"]
+        }
+      },
+      {
+        "type": "main",
+        "layout": "three-column",
+        "columns": [
+          {
+            "width": "33%",
+            "components": [
+              {
+                "type": "task-column",
+                "props": {
+                  "title": "Working",
+                  "tasks": [
+                    {
+                      "title": "Fix login bug",
+                      "description": "Resolve the JWT token refresh issue.",
+                      "tags": ["Backend", "Urgent"],
+                      "dueDate": "2025-08-12",
+                      "assignees": ["You"]
+                    },
+                    {
+                      "title": "Design project logo",
+                      "description": "Create logo for TeamSync marketing site.",
+                      "tags": ["Design"],
+                      "dueDate": "2025-08-15",
+                      "assignees": ["UI Team"]
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "width": "33%",
+            "components": [
+              {
+                "type": "task-column",
+                "props": {
+                  "title": "In Progress",
+                  "tasks": [
+                    {
+                      "title": "Build task assignment API",
+                      "description": "REST endpoint for task assignment & update",
+                      "tags": ["API", "TeamSync"],
+                      "dueDate": "2025-08-18",
+                      "assignees": ["Backend Team"]
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "width": "33%",
+            "components": [
+              {
+                "type": "task-column",
+                "props": {
+                  "title": "Completed",
+                  "tasks": [
+                    {
+                      "title": "Setup PostgreSQL schema",
+                      "description": "All tables for users, tasks, logs created",
+                      "tags": ["Database"],
+                      "completedOn": "2025-08-05",
+                      "assignees": ["DBA"]
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "progress-donut",
+                "props": {
+                  "title": "Task Activity",
+                  "progressData": {
+                    "Progress": 45,
+                    "To-Do": 25,
+                    "Completed": 30
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "footer",
+        "props": {
+          "quickActions": [
+            "Create New Task",
+            "Assign to Team",
+            "View Team Progress",
+            "Generate Report"
+          ],
+          "style": "sticky"
+        }
+      }
+    ]
+  }
+}
